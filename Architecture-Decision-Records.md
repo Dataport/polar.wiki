@@ -14,6 +14,6 @@ From now on, all greater or debatable architectural decisions shall be denoted a
 
 ## Consequences
 
-* + Architecture decisions will become more transparent and understandable.
-* + A truth base is defined and referencable.
-* - Time needed for documentation.
+* (+) Architecture decisions will become more transparent and understandable.
+* (+) A truth base is defined and referencable.
+* (-) Time needed for documentation.

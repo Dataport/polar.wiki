@@ -1,3 +1,21 @@
+# 2023-11-29 Error toasts have to be dismissed manually
+
+## Status
+
+Proposed.
+
+## Context
+
+Information relevant for the user is displayed in toasts which after a custom set timeout close automatically.
+
+## Decision
+
+A timeout set for toasts that contain error messages will be ignored. Such toasts can only be closed manually by clicking the close button.
+
+## Consequences
+
+* (+) The user is forced to handle error messages and thus is more aware of errors that occur.
+
 # 2023-11-07 Plugin-based architecture
 
 ## Status

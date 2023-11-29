@@ -6,7 +6,7 @@ Proposed.
 
 ## Context
 
-Information relevant for the user is displayed in toasts which after a custom set timeout close automatically.
+Information relevant for the user is displayed in toasts which close automatically after a custom timeout.
 
 ## Decision
 

@@ -10,7 +10,7 @@ OL Map interactions are usually side effects by nature, but are not asynchronous
 
 ## Decision
 
-It has been decided that map side effects do not belong to actions, but to mutations.
+It has been decided that map side effects do not belong to mutations, but to actions.
 
 ## Consequences
 

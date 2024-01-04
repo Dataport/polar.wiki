@@ -6,7 +6,7 @@ Accepted.
 
 ## Context
 
-`actions`, `utils` and `lib`-packages can often consist of very similar code. It was not always clear enough, where to place certain functionality and ultimately up to each developers own preference.
+`actions`, `utils` and `lib`-packages can often consist of very similar code. It was not always clear enough where to place certain functionality, which was ultimately up to each developers own preference.
 
 ## Decision
 

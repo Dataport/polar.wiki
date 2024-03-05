@@ -1,3 +1,23 @@
+# 2024-03-05 How to expose additional exports of a package
+
+## Status
+
+Proposed.
+
+## Context
+
+There are multiple ways of exposing additional exports of a package. They can either be exposed in the main file or configured as additional export nodes via rollup and the package.json.
+
+## Decision
+
+All exports should be exposed through the main file of the package as additional named exports.
+
+## Consequences
+
+* (+) A package consumer does not need to know additional paths to import.
+* (+) This pattern is established by most major frameworks.
+* (-) This restriction must be manually enforced.
+
 # 2024-01-10 `console` statement standardization
 
 ## Status
@@ -16,10 +36,6 @@ All `console.warn` and `console.error` messages have to include the package in w
 
 * (+) Errors and warnings can more easily be tracked back to the place in which they occur.
 * (-) This restriction must be manually enforced.
-
-
-
-
 
 # 2024-01-02 Difference between actions, utils and lib-packages
 

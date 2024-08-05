@@ -1,3 +1,24 @@
+# 2024-08-05 Configuration parameters in tables have to be ordered by a) required and b) alphabetically.
+
+## Status
+
+Proposed.
+
+## Context
+
+If a developer is reading the docs, having the configuration parameters order first by required values then alphabetically makes it easier to find relevant parameters.
+
+## Decision
+
+Open.
+
+## Consequences
+
+* (+) Better readability of documentation.
+* (+) Clear placement of new parameters.
+* (-) This restriction must be manually enforced.
+
+
 # 2024-03-05 How to expose additional exports of a package
 
 ## Status

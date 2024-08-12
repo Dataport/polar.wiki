@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed.
+Accepted.
 
 ## Context
 
@@ -10,7 +10,7 @@ If a developer is reading the docs, having the configuration parameters order fi
 
 ## Decision
 
-Open.
+All docs shall be sorted as proposed.
 
 ## Consequences
 

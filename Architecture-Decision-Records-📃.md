@@ -1,3 +1,70 @@
+# 2025-02-24 Revoke "2024-01-02 Difference between actions, utils and lib-packages" regarding "Does the functionality also change some part of the state? `action`"
+
+## Status
+
+In Discussion.
+
+## Context
+
+The differentiation in question does make coding less flexible and enforces making some methods "public" that may logically remain locally hidden (think "sub-routine") inside an action module. This is especially true for inconsequential side-effects ("toasting") and effects that only make sense in the context of their caller's execution. Redelegating all such effects from callee to caller leads to textually long callers that may now execute dispatchments out of their concern and lengthen their LOC size above lint limit.
+
+If decided to be accepted, the original ADR shall me modified with the line in question crossed out with reference to this ADR. (~~example~~)
+
+## Decision
+
+TODO
+
+## Consequences
+
+* (+) More flexibility when handling dispatchments inside of an action module.
+* (+) No longer forced to publish actions to plugin level when they don't make sense standalone.
+
+# 2025-02-24 Revoke "2024-03-05 How to expose additional exports of a package"
+
+## Status
+
+In Discussion.
+
+## Context
+
+Currently, each plugin features a "barrel file" re-exporting all "allowed" imports. This export model should be given up [as ol does it and for the same reasons](https://github.com/openlayers/openlayers/issues/16461) to allow for better modularity options in future development iterations. This is especially relevant to POLAR since the re-use of e.g. the store without the UI or the UI outside of the plugin are intended to be future features.
+
+If accepted, the original ADR shall gain an additional sentence linking to this ADR regarding this future change, as this won't be executed easily, in a short time, or in a single step.
+
+## Decision
+
+TODO
+
+## Consequences
+
+* (+) Parts of modules can be used easier and independently.
+* (+) Using existing (partial) implementations becomes easier.
+* (-) In the long run we'll have to document clearer which parts are considered fixed API to retain flexibility and clear breaking change indications. In the short run, it's only relevant to us.
+
+# 2025-02-24 Revoke "2023-11-07 Plugin-based architecture" regarding packaging
+
+## Status
+
+In Discussion.
+
+## Context
+
+The current structure uses NPM packages so segment the codebase into reusable parts. These packages have no known outside usage and slow down development in various positions as well as make documentation and changelogs a burden. Instead of a differentiation of core, plugins, and libs, all of these parts shall reside in a single package whilst maintaining the current pluginability feature. This single package shall also offer a default modulith client with all parts readymade for instantiating that can optionally be used.
+
+If accepted, the original ADR shall gain an additional sentence linking to this ADR regarding this future change, as this won't be executed easily, in a short time, or in a single step.
+
+## Decision
+
+TODO
+
+## Consequences
+
+* (+) Easier maintenance (no superfluous changelogs, easier type access, less boilerplate, faster releases).
+* (+) Easier to understand the codebase.
+* (-) It's not possible to use different versions of packages in the same client, especially old versions.
+  * (+) We never did this anyway and it may have produced complex fix scenarios (LTS for majors?) that no longer may occur.
+* (-) We'll have to introduce technical limitations (architecture checks) regarding imports to prevent the codebase structure from degrading to spaghetti.
+
 # 2024-08-05 Configuration parameters in tables have to be ordered by a) required and b) alphabetically.
 
 ## Status

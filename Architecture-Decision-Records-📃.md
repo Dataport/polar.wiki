@@ -12,7 +12,7 @@ If decided to be accepted, the original ADR shall me modified with the line in q
 
 ## Decision
 
-TODO
+Withdrawn after https://github.com/Dataport/polar/pull/301 removes the root issue of this request.
 
 ## Consequences
 

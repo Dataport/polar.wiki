@@ -1,24 +1,3 @@
-# 2025-02-24 Revoke "2024-01-02 Difference between actions, utils and lib-packages" regarding "Does the functionality also change some part of the state? `action`"
-
-## Status
-
-In Discussion.
-
-## Context
-
-The differentiation in question does make coding less flexible and enforces making some methods "public" that may logically remain locally hidden (think "sub-routine") inside an action module. This is especially true for inconsequential side-effects ("toasting") and effects that only make sense in the context of their caller's execution. Redelegating all such effects from callee to caller leads to textually long callers that may now execute dispatchments out of their concern and lengthen their LOC size above lint limit.
-
-If decided to be accepted, the original ADR shall me modified with the line in question crossed out with reference to this ADR. (~~example~~)
-
-## Decision
-
-Withdrawn after https://github.com/Dataport/polar/pull/301 removes the root issue of this request.
-
-## Consequences
-
-* (+) More flexibility when handling dispatchments inside of an action module.
-* (+) No longer forced to publish actions to plugin level when they don't make sense standalone.
-
 # 2025-02-24 Revoke "2024-03-05 How to expose additional exports of a package"
 
 ## Status

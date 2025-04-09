@@ -1,25 +1,3 @@
-# 2025-02-24 Revoke "2024-03-05 How to expose additional exports of a package"
-
-## Status
-
-In Discussion.
-
-## Context
-
-Currently, each plugin features a "barrel file" re-exporting all "allowed" imports. This export model should be given up [as ol does it and for the same reasons](https://github.com/openlayers/openlayers/issues/16461) to allow for better modularity options in future development iterations. This is especially relevant to POLAR since the re-use of e.g. the store without the UI or the UI outside of the plugin are intended to be future features.
-
-If accepted, the original ADR shall gain an additional sentence linking to this ADR regarding this future change, as this won't be executed easily, in a short time, or in a single step.
-
-## Decision
-
-TODO
-
-## Consequences
-
-* (+) Parts of modules can be used easier and independently.
-* (+) Using existing (partial) implementations becomes easier.
-* (-) In the long run we'll have to document clearer which parts are considered fixed API to retain flexibility and clear breaking change indications. In the short run, it's only relevant to us.
-
 # 2025-02-24 Revoke "2023-11-07 Plugin-based architecture" regarding packaging
 
 ## Status

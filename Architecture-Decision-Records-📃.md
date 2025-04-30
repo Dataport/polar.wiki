@@ -2,7 +2,7 @@
 
 ## Status
 
-In Discussion.
+Accepted.
 
 ## Context
 
@@ -12,7 +12,7 @@ If accepted, the original ADR shall gain an additional sentence linking to this 
 
 ## Decision
 
-TODO
+We will restructure the architecture as shown in the next big major version.
 
 ## Consequences
 

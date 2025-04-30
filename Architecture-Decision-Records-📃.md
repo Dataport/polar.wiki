@@ -149,7 +149,7 @@ A timeout set for toasts that contain error messages will be ignored. Such toast
 
 ## Status
 
-Accepted.
+~~Accepted.~~ Reverted. https://github.com/Dataport/polar/wiki/Architecture-Decision-Records-%F0%9F%93%83#2025-02-24-revoke-2023-11-07-plugin-based-architecture-regarding-packaging
 
 ## Context
 

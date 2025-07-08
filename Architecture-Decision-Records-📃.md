@@ -1,3 +1,74 @@
+# 2025-07-08 Manage ADRs with Git
+
+## Status
+
+Proposed.
+
+## Context
+
+Currently, ADRs are managed in a single GitHub wiki page of POLAR.
+
+## Decision
+
+We move the ADRs to the repository in a documentation folder. We write one file per ADR.
+
+## Consequences
+
+- (+) Changes to ADRs can be tracked via Git.
+- (+) Non-maintainers can propose ADR changes using Pull Requests.
+- (+) Related discussions which are not written into the ADR can be tracked using the Pull Request.
+- (-) There is more overhead in creating and updating ADRs, which may lead to writing less of them.
+
+# 2025-07-08 Use Pug engine for HTML pages
+
+## Status
+
+Proposed.
+
+## Context
+
+Currently, we write plain HTML as the <template> part of Vue SFCs.
+
+## Decision
+
+We use the templating engine Pug for writing <template>s in Vue SFCs.
+
+HTML pages as demos for the clients stay as they are for now. 
+
+## Consequences
+
+- (+) Pug has a readable and concise syntax, whereas HTML is very verbose.
+- (+) Pug enforces correct indentation.
+- (-) We introduce additional dependencies.
+- (-) Developers who are already used to writing HTML need to get used to Pug.
+
+# 2025-07-08 Split customer-specific clients into separate repositories
+
+## Status
+
+Proposed.
+
+## Context
+
+The new architecture, as introduced by ADR xxxx, has a generic NPM package (@polar/polar, which replaces the packages @polar/core, @polar/lib-X, @polar/plugin-X and @polar/client-generic) and several customer-specific clients (@polar/client-X).
+
+The customer-specific clients are developed because of individual contracts and are (usually) not of major interest for other users. The maintenance of these clients is done primarily for the customers and does not contribute to the project's vision.
+
+## Decision
+
+Customer-specific clients (i.e., clients that are not the snowbox or the generic client) are moved to separate repositories (one repository per client).
+
+The new structure shall ensure that core changes can still be developed against a customer-specific client using HMR.
+
+## Consequences
+
+- (+) The repository structure is easier to understand (no monorepo).
+- (+) Rules for contributions can be different between core and clients.
+- (+) Contributors do not have to deal with customer-specific clients.
+- (+) Real-world examples for implementing your own client in your own repository are provided.
+- (-) Following up with updates needs to be done in different repositories.
+  - (+) However, SemVer is used and helpers such as renovate exist.
+
 # 2025-02-24 Revoke "2023-11-07 Plugin-based architecture" regarding packaging
 
 ## Status

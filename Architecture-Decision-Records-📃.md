@@ -27,11 +27,11 @@ Proposed.
 
 ## Context
 
-Currently, we write plain HTML as the <template> part of Vue SFCs.
+Currently, we write plain HTML as the &lt;template&gt; part of Vue SFCs.
 
 ## Decision
 
-We use the templating engine Pug for writing <template>s in Vue SFCs.
+We use the templating engine Pug for writing &lt;template&gt;s in Vue SFCs.
 
 HTML pages as demos for the clients stay as they are for now. 
 

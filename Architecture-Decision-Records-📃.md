@@ -46,7 +46,7 @@ HTML pages as demos for the clients stay as they are for now.
 
 ## Status
 
-Proposed.
+Accepted.
 
 ## Context
 
@@ -66,8 +66,10 @@ The new structure shall ensure that core changes can still be developed against 
 - (+) Rules for contributions can be different between core and clients.
 - (+) Contributors do not have to deal with customer-specific clients.
 - (+) Real-world examples for implementing your own client in your own repository are provided.
+- (+) Generating SBOMs is easier.
 - (-) Following up with updates needs to be done in different repositories.
   - (+) However, SemVer is used and helpers such as renovate exist.
+- (o) Documentation of breaking changes including a migration guide is necessary.
 
 # 2025-02-24 Revoke "2023-11-07 Plugin-based architecture" regarding packaging
 

@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed.
+Accepted.
 
 ## Context
 
@@ -14,10 +14,8 @@ We move the ADRs to the repository in a documentation folder. We write one file 
 
 ## Consequences
 
-- (+) Changes to ADRs can be tracked via Git.
-- (+) Non-maintainers can propose ADR changes using Pull Requests.
-- (+) Related discussions which are not written into the ADR can be tracked using the Pull Request.
-- (-) There is more overhead in creating and updating ADRs, which may lead to writing less of them.
+- (+) Changes to ADRs can more comfortably be tracked via Git.
+- (o) There is more overhead in creating and updating ADRs, which may lead to writing less of them.
 
 # 2025-07-08 Use Pug engine for HTML pages
 

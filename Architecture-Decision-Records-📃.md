@@ -23,7 +23,7 @@ We move the ADRs to the repository in a documentation folder. We write one file 
 
 ## Status
 
-Proposed.
+Declined.
 
 ## Context
 
